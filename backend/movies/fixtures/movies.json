@@ -1,0 +1,478 @@
+[
+ {
+  "title": "The Shawshank Redemption",
+  "year": 1994,
+  "genres": [
+   "Drama",
+   "Crime"
+  ]
+ },
+ {
+  "title": "The Godfather",
+  "year": 1972,
+  "genres": [
+   "Drama",
+   "Crime"
+  ]
+ },
+ {
+  "title": "The Dark Knight",
+  "year": 2008,
+  "genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ]
+ },
+ {
+  "title": "Pulp Fiction",
+  "year": 1994,
+  "genres": [
+   "Crime",
+   "Thriller"
+  ]
+ },
+ {
+  "title": "Fight Club",
+  "year": 1999,
+  "genres": [
+   "Drama",
+   "Thriller"
+  ]
+ },
+ {
+  "title": "Forrest Gump",
+  "year": 1994,
+  "genres": [
+   "Drama",
+   "Romance"
+  ]
+ },
+ {
+  "title": "Inception",
+  "year": 2010,
+  "genres": [
+   "Sci-Fi",
+   "Action",
+   "Thriller"
+  ]
+ },
+ {
+  "title": "The Matrix",
+  "year": 1999,
+  "genres": [
+   "Sci-Fi",
+   "Action"
+  ]
+ },
+ {
+  "title": "Interstellar",
+  "year": 2014,
+  "genres": [
+   "Sci-Fi",
+   "Drama",
+   "Adventure"
+  ]
+ },
+ {
+  "title": "Goodfellas",
+  "year": 1990,
+  "genres": [
+   "Crime",
+   "Drama"
+  ]
+ },
+ {
+  "title": "Se7en",
+  "year": 1995,
+  "genres": [
+   "Crime",
+   "Thriller",
+   "Mystery"
+  ]
+ },
+ {
+  "title": "The Silence of the Lambs",
+  "year": 1991,
+  "genres": [
+   "Thriller",
+   "Crime",
+   "Horror"
+  ]
+ },
+ {
+  "title": "Spirited Away",
+  "year": 2001,
+  "genres": [
+   "Animation",
+   "Fantasy",
+   "Adventure"
+  ]
+ },
+ {
+  "title": "Toy Story",
+  "year": 1995,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family"
+  ]
+ },
+ {
+  "title": "Up",
+  "year": 2009,
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Family"
+  ]
+ },
+ {
+  "title": "Coco",
+  "year": 2017,
+  "genres": [
+   "Animation",
+   "Family",
+   "Fantasy"
+  ]
+ },
+ {
+  "title": "Inside Out",
+  "year": 2015,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family"
+  ]
+ },
+ {
+  "title": "WALL·E",
+  "year": 2008,
+  "genres": [
+   "Animation",
+   "Sci-Fi",
+   "Family"
+  ]
+ },
+ {
+  "title": "The Lion King",
+  "year": 1994,
+  "genres": [
+   "Animation",
+   "Drama",
+   "Family"
+  ]
+ },
+ {
+  "title": "Finding Nemo",
+  "year": 2003,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family"
+  ]
+ },
+ {
+  "title": "The Lord of the Rings: The Fellowship of the Ring",
+  "year": 2001,
+  "genres": [
+   "Fantasy",
+   "Adventure"
+  ]
+ },
+ {
+  "title": "Harry Potter and the Philosopher's Stone",
+  "year": 2001,
+  "genres": [
+   "Fantasy",
+   "Family",
+   "Adventure"
+  ]
+ },
+ {
+  "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+  "year": 2003,
+  "genres": [
+   "Adventure",
+   "Fantasy",
+   "Comedy"
+  ]
+ },
+ {
+  "title": "Jurassic Park",
+  "year": 1993,
+  "genres": [
+   "Adventure",
+   "Sci-Fi"
+  ]
+ },
+ {
+  "title": "Back to the Future",
+  "year": 1985,
+  "genres": [
+   "Sci-Fi",
+   "Comedy",
+   "Adventure"
+  ]
+ },
+ {
+  "title": "Star Wars: A New Hope",
+  "year": 1977,
+  "genres": [
+   "Sci-Fi",
+   "Adventure",
+   "Fantasy"
+  ]
+ },
+ {
+  "title": "Alien",
+  "year": 1979,
+  "genres": [
+   "Sci-Fi",
+   "Horror"
+  ]
+ },
+ {
+  "title": "The Shining",
+  "year": 1980,
+  "genres": [
+   "Horror",
+   "Mystery"
+  ]
+ },
+ {
+  "title": "Get Out",
+  "year": 2017,
+  "genres": [
+   "Horror",
+   "Mystery",
+   "Thriller"
+  ]
+ },
+ {
+  "title": "A Quiet Place",
+  "year": 2018,
+  "genres": [
+   "Horror",
+   "Sci-Fi",
+   "Thriller"
+  ]
+ },
+ {
+  "title": "Hereditary",
+  "year": 2018,
+  "genres": [
+   "Horror",
+   "Drama",
+   "Mystery"
+  ]
+ },
+ {
+  "title": "It",
+  "year": 2017,
+  "genres": [
+   "Horror",
+   "Fantasy"
+  ]
+ },
+ {
+  "title": "La La Land",
+  "year": 2016,
+  "genres": [
+   "Romance",
+   "Drama",
+   "Musical"
+  ]
+ },
+ {
+  "title": "Titanic",
+  "year": 1997,
+  "genres": [
+   "Romance",
+   "Drama"
+  ]
+ },
+ {
+  "title": "Pride & Prejudice",
+  "year": 2005,
+  "genres": [
+   "Romance",
+   "Drama"
+  ]
+ },
+ {
+  "title": "Before Sunrise",
+  "year": 1995,
+  "genres": [
+   "Romance",
+   "Drama"
+  ]
+ },
+ {
+  "title": "The Notebook",
+  "year": 2004,
+  "genres": [
+   "Romance",
+   "Drama"
+  ]
+ },
+ {
+  "title": "Eternal Sunshine of the Spotless Mind",
+  "year": 2004,
+  "genres": [
+   "Romance",
+   "Sci-Fi",
+   "Drama"
+  ]
+ },
+ {
+  "title": "Superbad",
+  "year": 2007,
+  "genres": [
+   "Comedy"
+  ]
+ },
+ {
+  "title": "The Grand Budapest Hotel",
+  "year": 2014,
+  "genres": [
+   "Comedy",
+   "Adventure",
+   "Crime"
+  ]
+ },
+ {
+  "title": "Groundhog Day",
+  "year": 1993,
+  "genres": [
+   "Comedy",
+   "Fantasy",
+   "Romance"
+  ]
+ },
+ {
+  "title": "The Hangover",
+  "year": 2009,
+  "genres": [
+   "Comedy"
+  ]
+ },
+ {
+  "title": "Knives Out",
+  "year": 2019,
+  "genres": [
+   "Mystery",
+   "Comedy",
+   "Crime"
+  ]
+ },
+ {
+  "title": "Mad Max: Fury Road",
+  "year": 2015,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sci-Fi"
+  ]
+ },
+ {
+  "title": "John Wick",
+  "year": 2014,
+  "genres": [
+   "Action",
+   "Thriller",
+   "Crime"
+  ]
+ },
+ {
+  "title": "Gladiator",
+  "year": 2000,
+  "genres": [
+   "Action",
+   "Drama",
+   "Adventure"
+  ]
+ },
+ {
+  "title": "Die Hard",
+  "year": 1988,
+  "genres": [
+   "Action",
+   "Thriller"
+  ]
+ },
+ {
+  "title": "Top Gun: Maverick",
+  "year": 2022,
+  "genres": [
+   "Action",
+   "Drama"
+  ]
+ },
+ {
+  "title": "Parasite",
+  "year": 2019,
+  "genres": [
+   "Thriller",
+   "Drama",
+   "Comedy"
+  ]
+ },
+ {
+  "title": "Whiplash",
+  "year": 2014,
+  "genres": [
+   "Drama",
+   "Musical"
+  ]
+ },
+ {
+  "title": "The Social Network",
+  "year": 2010,
+  "genres": [
+   "Drama"
+  ]
+ },
+ {
+  "title": "Oppenheimer",
+  "year": 2023,
+  "genres": [
+   "Drama",
+   "History"
+  ]
+ },
+ {
+  "title": "Dune",
+  "year": 2021,
+  "genres": [
+   "Sci-Fi",
+   "Adventure"
+  ]
+ },
+ {
+  "title": "Everything Everywhere All at Once",
+  "year": 2022,
+  "genres": [
+   "Sci-Fi",
+   "Comedy",
+   "Action"
+  ]
+ },
+ {
+  "title": "Amélie",
+  "year": 2001,
+  "genres": [
+   "Comedy",
+   "Romance"
+  ]
+ },
+ {
+  "title": "Gone Girl",
+  "year": 2014,
+  "genres": [
+   "Thriller",
+   "Mystery",
+   "Drama"
+  ]
+ }
+]
